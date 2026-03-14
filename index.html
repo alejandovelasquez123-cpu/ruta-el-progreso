@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portal Rural El Progreso | Comunidad Sostenible</title>
+  
+  <meta name="description" content="Comunidad Rural El Progreso - Producción agrícola y ganadera sostenible. Inscripciones abiertas."/>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --color-primary: #2e7d32;
+      --color-secondary: #f57c00;
+      --color-text: #333;
+      --color-light: #f8f9fa;
+      --color-gray: #6c757d;
+      --color-error: #c62828;
+      --color-success: #2e7d32;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      color: var(--color-text);
+      background: var(--color-light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)),
+                  url('https://images.unsplash.com/photo-1500595046743-ee5a8a800ec2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover;
+      color: white;
+      text-align: center;
+      padding: 5rem 1.5rem 4rem;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      background: var(--color-primary);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      padding: 1.1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      transition: 0.25s;
+    }
+
+    nav a:hover { background: rgba(255,255,255,0.18); }
+
+    main {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    h2 {
+      color: var(--color-primary);
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      margin: 0 0 1.8rem;
+      border-bottom: 3px solid var(--color-secondary);
+      padding-bottom: 0.6rem;
+      display: inline-block;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .production {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: var(--color-secondary);
+      margin: 1rem 0;
+    }
+
+    /* ── Formulario ─────────────────────────────────────────────── */
+    form {
+      display: grid;
+      gap: 1.4rem;
+      max-width: 500px;
+    }
+
+    label {
+      font-weight: 500;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(46,125,50,0.15);
+    }
+
+    button {
+      background: var(--color-primary);
+      color: white;
+      border: none;
+      padding: 0.9rem 1.8rem;
+      font-size: 1.1rem;
+      font-weight: 500;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    button:hover {
+      background: #1b5e20;
+    }
+
+    .error-message {
+      color: var(--color-error);
+      font-size: 0.9rem;
+      margin-top: 0.3rem;
+      min-height: 1.2rem;
+    }
+
+    .success-message {
+      color: var(--color-success);
+      font-weight: 500;
+      margin-top: 1rem;
+      padding: 1rem;
+      background: #e8f5e9;
+      border-radius: 6px;
+      display: none;
+    }
+
+    footer {
+      background: var(--color-primary);
+      color: white;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      margin-top: 5rem;
+    }
+
+    @media (max-width: 680px) {
+      header h1 { font-size: 2.4rem; }
+      nav ul { flex-direction: column; gap: 0.8rem; }
+      h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Portal Rural El Progreso</h1>
+    <p>Comunidad comprometida con la agricultura y ganadería sostenible</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#agricultura">Agricultura</a></li>
+      <li><a href="#ganaderia">Ganadería</a></li>
+      <li><a href="#inscripcion">Inscripción</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="agricultura">
+      <h2>Agricultura</h2>
+      <div class="card">
+        <h3>Producción de Maíz</h3>
+        <p class="production">≈ 300 kg semanales</p>
+        <p>Maíz amarillo cultivado con prácticas agroecológicas y rotación de cultivos.</p>
+      </div>
+    </section>
+
+    <section id="ganaderia">
+      <h2>Ganadería</h2>
+      <div class="card">
+        <h3>Producción Lechera</h3>
+        <p class="production">≈ 120 litros semanales</p>
+        <p>Leche fresca de vacas Holstein, Jersey y cruces criollos. Ordeño higiénico y enfriamiento inmediato.</p>
+      </div>
+    </section>
+
+    <section id="inscripcion">
+      <h2>Inscripción</h2>
+      <div class="card">
+        <h3>Únete a la comunidad</h3>
+        <p>Completa el siguiente formulario para registrarte como interesado en participar en la comunidad.</p>
+
+        <form id="inscripcionForm" novalidate>
+          <div>
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan David Gómez">
+            <div class="error-message" id="errorNombre"></div>
+          </div>
+
+          <div>
+            <label for="edad">Edad *</label>
+            <input type="number" id="edad" name="edad" min="1" required placeholder="Ej: 28">
+            <div class="error-message" id="errorEdad"></div>
+          </div>
+
+          <div>
+            <label for="contacto">Número de contacto (10 dígitos) *</label>
+            <input type="tel" id="contacto" name="contacto" pattern="[0-9]{10}" required placeholder="Ej: 3124567890">
+            <div class="error-message" id="errorContacto"></div>
+          </div>
+
+          <button type="submit">Enviar inscripción</button>
+
+          <div class="success-message" id="mensajeExito">
+            ¡Inscripción registrada con éxito! Pronto nos pondremos en contacto.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Comunidad Rural El Progreso © 2025 – Antioquia, Colombia</p>
+    <p style="margin-top:0.6rem; opacity:0.9;">Produciendo con respeto por la tierra y las personas</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById('inscripcionForm');
+    const mensajeExito = document.getElementById('mensajeExito');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      // Limpiar mensajes anteriores
+      document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+      mensajeExito.style.display = 'none';
+
+      let esValido = true;
+
+      // 1. Nombre
+      const nombre = document.getElementById('nombre').value.trim();
+      if (nombre.length < 2) {
+        document.getElementById('errorNombre').textContent = 'El nombre debe tener al menos 2 caracteres';
+        esValido = false;
+      }
+
+      // 2. Edad > 12
+      const edad = parseInt(document.getElementById('edad').value);
+      if (isNaN(edad) || edad <= 12) {
+        document.getElementById('errorEdad').textContent = 'Debes tener más de 12 años';
+        esValido = false;
+      }
+
+      // 3. Contacto → exactamente 10 dígitos
+      const contacto = document.getElementById('contacto').value.trim();
+      const soloDigitos = contacto.replace(/\D/g, '');
+      if (soloDigitos.length !== 10) {
+        document.getElementById('errorContacto').textContent = 'El número debe tener exactamente 10 dígitos';
+        esValido = false;
+      }
+
+      // Si todo está correcto → simular envío exitoso
+      if (esValido) {
+        mensajeExito.style.display = 'block';
+        form.reset();
+        
+        // Opcional: simular envío real (descomenta si lo necesitas)
+        // console.log('Datos enviados:', { nombre, edad, contacto: soloDigitos });
+      }
+    });
+
+    // Opcional: limpiar error al escribir
+    document.querySelectorAll('input').forEach(input => {
+      input.addEventListener('input', function() {
+        const errorEl = document.getElementById('error' + this.id.charAt(0).toUpperCase() + this.id.slice(1));
+        if (errorEl) errorEl.textContent = '';
+      });
+    });
+  </script>
+
+</body>
+</html>
